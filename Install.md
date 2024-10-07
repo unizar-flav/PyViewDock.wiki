@@ -6,6 +6,7 @@ In order to correctly display the plug-in, the library **PyQt5** must be install
 - [Incentive PyMOL](https://pymol.org): PyQt5 is already installed, no action required.
 - [Open-source PyMOL](https://github.com/schrodinger/pymol-open-source): Usually installed by `pip`, but can be ensured to be installed by the command `python -m pip install pyqt5 --user`
 
+
 ## Installation instructions
 
 PyViewDock is designed to be easily installable. 
@@ -18,3 +19,6 @@ Alternatively, in the step 2, a zip file obtained from the [releases section](ht
 
 For developers: clone the repository and it to the search path at `Plugin Manager > Settings`
 
+
+## Update
+To update to a newer version, simply follow the same steps described above to install the plug-in. The new version will overwrite the existing one.
